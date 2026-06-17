@@ -1,11 +1,15 @@
 # LIDS analysis
 
-Analysis code for the LIDS component of Mattutini et al. (2026).
+Analysis code for the LIDS component of:
+
+**Rhythmic characterization of extreme circadian preferences in everyday life**
+
+Lorenzo Tonetti, Federica Giudetti, Edoardo Maria Rossi, Marcello Sicbaldi, and Vincenzo Natale.
 
 ## Repository contents
 
 - `cosine_fit.py`: projection-based cosine fitting and LIDS fit-quality metrics.
-- `notebook_mattutini2026.ipynb`: reproducible notebook for loading actigraphy exports, computing LIDS, fitting cosine periods, and exporting per-subject results.
+- `main.ipynb`: reproducible notebook for loading actigraphy exports, computing LIDS, fitting cosine periods, and exporting per-subject results.
 - `tests/test_cosine_fit.py`: lightweight checks for the fitting utilities.
 
 ## Data layout
@@ -46,7 +50,7 @@ pip install -r requirements.txt
 
 ## Run
 
-Open `notebook_mattutini2026.ipynb` in JupyterLab or VS Code and run the cells from top to bottom after adding the source workbooks.
+Open `main.ipynb` in JupyterLab or VS Code and run the cells from top to bottom after adding the source workbooks.
 
 To run the utility tests:
 
