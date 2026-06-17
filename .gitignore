@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+.venv/
+venv/
+env/
+
+# Local/raw analysis data and generated results.
+mattutini2026/
+results_mattutini_2026/
+
+# Manuscripts and reference papers are intentionally not part of the code repo.
+*.docx
+*.pdf
