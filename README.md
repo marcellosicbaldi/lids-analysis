@@ -1,5 +1,7 @@
 # LIDS analysis
 
+![LIDS analysis figure](figures/LIDS.png)
+
 Analysis code for the LIDS component of:
 
 **Rhythmic characterization of extreme circadian preferences in everyday life**
